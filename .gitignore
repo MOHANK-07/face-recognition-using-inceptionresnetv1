@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Private datasets
+data/*
+!data/README.md
+
+# Model checkpoints and weights
+models/*
+!models/README.md
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz
+
+# Face images and biometric data
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+
+# Generated reports
+reports/*
+!reports/README.md
+!reports/learning_curves.png
+
+# Python experiment outputs
+*.npy
+*.npz
+*.pkl
+*.pickle

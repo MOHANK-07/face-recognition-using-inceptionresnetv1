@@ -1,0 +1,9 @@
+# Install a compatible torch / torchvision pair separately for your OS and CUDA setup:
+# https://pytorch.org/get-started/locally/
+facenet-pytorch==2.5.3
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+Pillow
